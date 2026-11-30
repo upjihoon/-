@@ -1,0 +1,8 @@
+# 허용한 파일만 올린다 (나머지는 자동으로 제외: 랭킹 기록, 오류 로그, 이전 실습 파일 등)
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/pc.css
+!/pc-*.js
+!/server.js
